@@ -1,5 +1,5 @@
 <pre><code><pre><code>
-<h1> Welcome to the Septurdle Wiki! </h1>  
+<h1> what is Septurdle? </h1>  
 </code></pre></code></pre>
 
 What is Septurdle?    
